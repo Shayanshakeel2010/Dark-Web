@@ -1,0 +1,9 @@
+body{
+    background-image:url(R.jpg);
+    background-repeat: no-repeat;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    height: 750px;
+    font-size: 30px;
+}
